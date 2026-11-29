@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/bh_skins/astronauta_v01/traje"
+    "$halflambert" "1"
+    "$nocull" "1"
+}
