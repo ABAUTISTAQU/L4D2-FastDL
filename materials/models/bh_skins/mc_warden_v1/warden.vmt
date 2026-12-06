@@ -1,0 +1,5 @@
+"vertexlitgeneric" {
+    "$basetexture" "models/bh_skins/mc_warden_v1/warden"
+	$nocull		"1"
+	"$nodecal" 1
+}

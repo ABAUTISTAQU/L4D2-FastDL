@@ -1,0 +1,12 @@
+"vertexlitgeneric" {
+    "$basetexture" "models/bh_skins/mc_warden_v1/warden-ears"
+	$nocull		"1"
+//	$translucent	"1"
+	"$nodecal" 1
+	"$rimlight"               "1"
+	"$rimlightexponent"       "3"
+	"$rimlightboost"          "4"
+	$allowalphatocoverage 1
+	$alphatest 1
+	$alphatestreference 0.1919810
+}

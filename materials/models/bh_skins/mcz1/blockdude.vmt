@@ -1,0 +1,35 @@
+"VertexLitGeneric"
+{
+       "$basetexture" "models/bh_skins/mcz1/blockdude"
+	"$nocull" 1
+	"$alphatest" 1
+	"$halflambert" 1
+	"$model" 1
+$allowdiffusemodulation 0
+$blendtintbybasealpha 0
+	
+	"$phong" "1"
+	//"$phongexponenttexture" "models/bh_skins/mcz1/blockdude_exponent"
+	"$phongexponent" "15"
+	
+	"$phongboost" "7"	
+	//"$lightwarptexture" "models/bh_skins/mcz1/blockdude_lightwarp"
+	"$phongfresnelranges"	"[0.04 0.4 0.5]"
+	
+	//"$rimlight"	"1"
+	//"$rimlightexponent" "4"
+
+vertexlitgeneric_dx8
+{
+$envmaptint "[.05 .03 .01]"
+$envmap env_cubemap
+	$envmapmask "models/bh_skins/mcz1/blockdude"
+}
+vertexlitgeneric_HDR_dx8
+{
+$envmaptint "[.22 .12 .07]"
+$envmap env_cubemap
+	$envmapmask "models/bh_skins/mcz1/blockdude"
+}
+"GPU>=2?$phong" 1
+}
